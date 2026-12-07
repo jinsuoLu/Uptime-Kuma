@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: plbstl/first-contribution@4b2b042fffa26792504a18e49aa9543a87bec077 # v4.1.0
+      - uses: plbstl/first-contribution@83d01791d731da2511177cd1d0e8834ee87678ab # v4.3.4
         with:
           pr-reactions: rocket
           pr-opened-msg: >
